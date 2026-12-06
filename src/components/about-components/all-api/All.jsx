@@ -1,16 +1,33 @@
-import { Link } from "react-router-dom";
+import { Link, useSearchParams } from "react-router-dom";
 import Api from "../../../pages/api/Api";
 import "./All.css";
 
 export default function All() {
-  const api = Api.posts;
+  const [searchParams] = useSearchParams();
+  const q = (searchParams.get("q") || "").trim();
+
+  let api = Api.posts;
+
+  if (q !== "") {
+    api = api.filter((post) => {
+      return (
+        post.title.includes(q) ||
+        post.excerpt.includes(q) ||
+        (post.tags || []).some((tag) => tag.includes(q)) ||
+        post.author.name.includes(q)
+      );
+    });
+  }
+
+  if (api.length === 0) {
+    return <p className="text-center w-100 py-5">مفيش نتايج مطابقة</p>;
+  }
 
   return (
     <>
       {api.map((post) => {
         return (
-          <>
-            <div className="col-lg-4 col-md-6">
+          <div className="col-lg-4 col-md-6" key={post.id}>
                 <div className="card overflow-hidden">
             <Link to={post.id} className=" text-decoration-none text-light ">
             <img src={post.image} className="card-img-top" alt="..." />
@@ -21,7 +38,7 @@ export default function All() {
                 {post.excerpt}
               </p>
             </div>
-            
+
             <div className="card-body d-flex justify-content-between align-items-center">
               <div className=" d-flex align-items-center gap-2">
                 <div>
@@ -37,7 +54,6 @@ export default function All() {
             </Link>
           </div>
             </div>
-          </>
         );
       })}
     </>
