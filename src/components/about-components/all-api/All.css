@@ -1,0 +1,34 @@
+.card{
+    background-color: #161616;
+    border-radius: 20px;
+    transition-duration: 0.3s;
+  }
+
+  .card-body img{
+    width: 40px;
+    border-radius: 50%;
+    border: 1px solid var(--colorspan);
+  }
+
+  .card-body span , p{
+    color: var(--color-two);
+    font-size: small;
+  }
+
+  .card-body i{
+    color: #a84a027f;
+  }
+
+  .card:hover i{
+    color: var(--color);
+    transform: translate(3px , 0);
+  }
+
+  .card:hover{
+    transform: translate(-1px, -3px);
+    cursor: pointer;
+  }
+
+  .card:hover .card-title{
+    color: var(--colorspan);
+  }

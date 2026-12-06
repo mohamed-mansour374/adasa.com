@@ -1,0 +1,167 @@
+#Distinct {
+  padding: 90px 0 30px;
+
+  h2 {
+    font-size: 60px;
+    line-height: 75px;
+    font-weight: 700;
+  }
+
+  .prg {
+    font-size: 18px;
+    line-height: 29px;
+    font-weight: 400;
+    color: var(--color-two);
+    margin: 0;
+  }
+
+  .span2 {
+    width: 100px;
+    padding: 2px 10px 5px;
+    border-radius: 20px;
+    border: 1px solid var(--colorspan);
+    text-align: center;
+    background-color: #24160b;
+    color: var(--color-two);
+  }
+
+  .show {
+    background-color: var(--color);
+    border: 0;
+    padding: 15px 18px;
+    border-radius: 10px;
+  }
+
+  .show:hover {
+    transform: translate(0, -2px);
+    transition-duration: 0.3s;
+  }
+
+  .show:hover i {
+    transform: translate(-3px, 0);
+    transition-duration: 0.3s;
+  }
+
+  .read {
+    color: var(--colorspan);
+  }
+
+  .read i {
+    color: var(--colorspan);
+  }
+
+  .cardd:hover h6 {
+    transform: translate(3px, 0);
+    transition-duration: 0.3s;
+  }
+
+  .cardd {
+    background-color: #161616;
+    border-radius: 20px;
+    max-height: 350px;
+    overflow: hidden;
+  }
+
+  .cardd:hover h4 {
+    transition-duration: 0.3s;
+    color: var(--colorspan);
+  }
+
+  .cardImage {
+    overflow: hidden;
+  }
+
+  .cardImage img {
+    height: 100%;
+    width: 500px;
+  }
+
+  .category {
+    width: 80px;
+    text-align: center;
+    border-radius: 25px;
+    border: 1px solid #3f2311;
+    background-color: #2e1e14;
+    color: var(--colorspan);
+    font-size: 12px;
+    font-weight: 500;
+  }
+
+  .card-body {
+    padding: 30px 15px;
+  }
+
+  h4 {
+    font-size: 1.875rem;
+    line-height: 2.375rem;
+    font-weight: 500;
+  }
+
+  p {
+    color: var(--color-two);
+    font-size: 16px;
+    line-height: 26px;
+  }
+
+  .avatar img {
+    width: 60px;
+    border: 1px solid var(--colorspan);
+    border-radius: 50%;
+  }
+
+  .circlee {
+    border-radius: 50%;
+    width: 10px;
+    height: 10px;
+    background-color: var(--color);
+    bottom: 2px;
+    left: 5px;
+  }
+}
+
+@media (max-width: 767px) {
+  #Distinct h2 {
+    font-size: xx-large;
+  }
+
+  #Distinct .cardd {
+    flex-direction: column !important;
+  }
+
+  #Distinct .cardImage {
+    width: 100% !important;
+    height: 220px;
+  }
+
+  #Distinct .card-body {
+    width: 100% !important;
+    margin-top: 12px;
+    padding: 0 4px;
+  }
+
+  #Distinct .card-title {
+    font-size: 18px;
+    line-height: 1.4;
+  }
+
+  #Distinct .card-text {
+    font-size: 14px;
+  }
+
+  #Distinct .prg {
+    font-size: 14px;
+    margin-bottom: 12px;
+  }
+}
+
+@media (min-width: 768px) and (max-width: 991px) {
+  #Distinct .cardd {
+    flex-direction: row !important;
+  }
+  #Distinct .cardImage {
+    width: 50% !important;
+  }
+  #Distinct .card-body {
+    width: 50% !important;
+  }
+}

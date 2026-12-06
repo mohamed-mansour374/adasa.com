@@ -1,0 +1,34 @@
+
+
+#navabout{
+    input{
+        width: 400px;
+        border-radius: 10px;
+        padding: 10px 25px;
+        background-color: #161616;
+        border: 1px solid rgba(56, 55, 55, 0.635);
+        color: #fff;
+    }
+
+    input::placeholder{
+        color: var(--color-two);
+    }
+
+
+    .btn {
+        background-color: #161616;
+        border-radius: 10px;
+        border: 1px solid rgba(56, 55, 55, 0.635);
+    }
+
+    .active{
+        background-color: var(--color);
+        color: #fff;
+    }
+
+    li a{
+        color: var(--color-two);
+    }
+}
+
+
